@@ -1,5 +1,5 @@
 version = 1
-revision = 5
+revision = 3
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -1677,7 +1677,7 @@ wheels = [
 
 [[package]]
 name = "s-layer-flint-charts"
-version = "0.2.0"
+version = "0.3.0"
 source = { editable = "." }
 dependencies = [
     { name = "orjson" },
@@ -1725,7 +1725,7 @@ requires-dist = [
     { name = "pyarrow", specifier = ">=18" },
     { name = "pydantic-ai-slim", marker = "extra == 'pydantic-ai'", specifier = ">=2.0" },
     { name = "s-layer-semantic-formats", specifier = ">=0.2.0,<0.3" },
-    { name = "semolina", specifier = ">=0.9.1" },
+    { name = "semolina", specifier = ">=0.10.0" },
     { name = "starlette", marker = "extra == 'server'", specifier = ">=0.40" },
 ]
 provides-extras = ["server", "pydantic-ai"]
