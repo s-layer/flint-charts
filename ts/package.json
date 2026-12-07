@@ -73,8 +73,8 @@
   "devDependencies": {
     "@assistant-ui/react": "0.15.38",
     "@biomejs/biome": "^2.6.3",
-    "@copilotkit/react-core": "1.90.2",
-    "@playwright/test": "1.65.1",
+    "@copilotkit/react-core": "1.91.0",
+    "@playwright/test": "1.65.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
