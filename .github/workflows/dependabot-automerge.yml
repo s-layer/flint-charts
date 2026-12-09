@@ -32,6 +32,7 @@ on:
       - "CI"
       - "PR Coverage Report"
       - "Claude Review"
+      - "Claude Fix"
     types: [completed]
 
 permissions:
