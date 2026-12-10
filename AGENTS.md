@@ -113,6 +113,12 @@ uv build
 - Update __all__ in __init__.py when adding public APIs
 - Write tests for new features (prefer TDD when appropriate)
 
+## GitHub Actions lockfile
+
+`.github/workflows/actions.lock` pins every action the workflows use, including the actions those actions use, to an exact commit. After adding a workflow or changing any `uses:` line, run `gh actions-lock --no-interactive` and commit the lockfile with the workflow change, or the "Verify lockfile" check fails. Install the extension with `gh extension install github/gh-actions-lock --pin v0.4.1`. Never edit the lockfile by hand. Dependabot updates it in its own PRs.
+
+The lockfile doesn't cover the reusable workflows claude-review and claude-fix call from another repository (`anentropic/github-reviewbot/...@main`): they run at whatever `main` points to, and changing that ref needs no lockfile update.
+
 ## Opening pull requests
 
 When you open a pull request, ask the user whether it needs a review. If they say yes:
