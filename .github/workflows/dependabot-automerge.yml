@@ -33,6 +33,7 @@ on:
       - "PR Coverage Report"
       - "Claude Review"
       - "Claude Fix"
+      - "Verify lockfile"
     types: [completed]
 
 permissions:

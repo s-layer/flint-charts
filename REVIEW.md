@@ -81,5 +81,7 @@ already happened, named under "Source".
   (`anentropic/github-reviewbot/...@main`) runs at a branch on purpose; neither is a
   finding. `pypa/gh-action-pypi-publish` is no exception: it takes a release tag, not
   the `release/v1` branch its docs show.
+  Also check `.github/workflows/actions.lock` changed in the same PR (`gh actions-lock
+  --no-interactive`); the "Verify lockfile" check fails without it.
   Source: a branch ref (`dtolnay/rust-toolchain@stable`) broke every job's setup in
   arrowmodel when the branch was force-pushed, and Dependabot never moves a branch ref.
