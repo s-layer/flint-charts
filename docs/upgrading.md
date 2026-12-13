@@ -94,6 +94,10 @@ now subclasses.
 0.3.0 needs `semolina>=0.10.0`; 0.2.0 accepted 0.9.1. A project pinned below 0.10.0 won't
 resolve until you raise the pin.
 
+0.3.0 also accepts `s-layer-semantic-formats` 0.3, which dbt-s-layer 1.0.0 needs; 0.2.0 stopped
+below 0.3. Only semolina 0.11.0 and later accept 0.3 too, so a project that has dbt-s-layer
+1.0.0 resolves to semolina 0.11.0 or later.
+
 ### Check your query tool descriptions
 
 Each query tool now describes its view with the view class's `description=`, and falls back to
