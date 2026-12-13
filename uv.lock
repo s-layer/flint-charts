@@ -1724,7 +1724,7 @@ requires-dist = [
     { name = "orjson", specifier = ">=3.10" },
     { name = "pyarrow", specifier = ">=18" },
     { name = "pydantic-ai-slim", marker = "extra == 'pydantic-ai'", specifier = ">=2.0" },
-    { name = "s-layer-semantic-formats", specifier = ">=0.2.0,<0.3" },
+    { name = "s-layer-semantic-formats", specifier = ">=0.2.0,<0.4" },
     { name = "semolina", specifier = ">=0.10.0" },
     { name = "starlette", marker = "extra == 'server'", specifier = ">=0.40" },
 ]
@@ -1753,27 +1753,27 @@ docs = [
 
 [[package]]
 name = "s-layer-semantic-formats"
-version = "0.2.0"
+version = "0.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a9/e4/2aeb547f5c98033334555cf05ef36612a9fa34d8e394099f548bf4e1545d/s_layer_semantic_formats-0.2.0.tar.gz", hash = "sha256:663368d1b94f6b53e851e7d869be9ff4224c92459c27b4c3920c7dd5afc27e2a", size = 20318, upload-time = "2026-10-27T08:34:05.195Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/09/54/39131896e03e6567f2010761422074d323fa834ba9d8f33a37795183cc09/s_layer_semantic_formats-0.3.0.tar.gz", hash = "sha256:1e24d38bdb1fa0bccec6976c08b3663a2cd73dea47d4f027c480a9af18a0a766", size = 23856, upload-time = "2026-12-07T20:20:14.219Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/ad/dd726b0ccc7030e8a7ea8b8161e0cb8d5cbd053f5e13be98c66ae1a9f38e/s_layer_semantic_formats-0.2.0-py3-none-any.whl", hash = "sha256:ca546e99300d587dce9c00f64d226f7a4d0eaa92f8c7792dd4eaf48d61b44ebc", size = 23077, upload-time = "2026-10-27T08:34:04.069Z" },
+    { url = "https://files.pythonhosted.org/packages/2f/e5/9646cd436e89a964993896124683068e400444f78b54684fee60cfdaec6e/s_layer_semantic_formats-0.3.0-py3-none-any.whl", hash = "sha256:7d492515ef589272ca7f734b0149d9a3289fd9c72fc11770cb69319ae97ebb47", size = 26815, upload-time = "2026-12-07T20:20:12.973Z" },
 ]
 
 [[package]]
 name = "semolina"
-version = "0.10.0"
+version = "0.11.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "adbc-poolhouse" },
     { name = "s-layer-semantic-formats" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0c/92/501f4fe99d7e51c4b12009e7a154f51a4291ddc826667653b58e1005d770/semolina-0.10.0.tar.gz", hash = "sha256:feb2e8b0b4ddbb60806ca24109287f107fd653196c56ed3fcac5f5e0d8d8976f", size = 246762, upload-time = "2026-11-20T22:45:09.65Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/95/a5956c801b824860931d9a00aa67a9d5335e4ad751ffaa3557c69e7dc9f5/semolina-0.11.0.tar.gz", hash = "sha256:e114b1b8c38371bf309ad38fdc58f7411e7353bfe20a818c4b4dae94a7a9f466", size = 247117, upload-time = "2026-12-11T21:32:55.717Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dd/7d/d190106dd6420a64f769e9c8a42c2735d15057eb163c75fe64a125787c65/semolina-0.10.0-py3-none-any.whl", hash = "sha256:5f37f294ba14964fb9dd9b6fa005d1aaeeb9eb3b9eb8dd9d6092b9db18860dd4", size = 270429, upload-time = "2026-11-20T22:45:08.347Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/f2/ed1b808fc66f07538f1e38f0bcc4d4779bae485124de393482d5e2efc8cb/semolina-0.11.0-py3-none-any.whl", hash = "sha256:0865692f88ca4b767ba300e1b3f550feac8a220805061b0c2f57bf5564dd6897", size = 270277, upload-time = "2026-12-11T21:32:54.193Z" },
 ]
 
 [[package]]
