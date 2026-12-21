@@ -52,7 +52,7 @@
     "test:browser": "playwright test"
   },
   "dependencies": {
-    "flint-chart": "1.2.1"
+    "flint-chart": "1.2.2"
   },
   "peerDependencies": {
     "@assistant-ui/react": "^0.15.0",
